@@ -3,7 +3,7 @@
 A modular, object-oriented inventory tracker prototype built with TypeScript for managing physical and digital products, calculating applicable taxes, and demonstrating core OOP principles.
 
 ## Project Structure
-
+```text
 inventory-tracker/
 ├── src/
 │   ├── models/
