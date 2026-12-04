@@ -1,5 +1,7 @@
-import { Product } from "../models/Product";
+import type { Product } from "../models/Product";
 
-export function calculateTax(product: Product): number {
+function calculateTax(product: Product): number {
   return product.getPriceWithTax();
 }
+
+export = calculateTax;
